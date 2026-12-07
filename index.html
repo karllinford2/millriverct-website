@@ -123,6 +123,11 @@
     .event .foot{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;}
     .event .tag{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--sand);border:1px solid var(--line);padding:.25rem .6rem;border-radius:999px;}
     .event a.rsvp{font-size:.85rem;font-weight:600;}
+    .event .agenda{list-style:none;margin:.4rem 0 0;padding:0;border-top:1px solid var(--line);}
+    .event .agenda li{display:grid;grid-template-columns:7.2rem 1fr;gap:.9rem;padding:.65rem 0;border-bottom:1px solid var(--line);}
+    .event .agenda .time{font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--tide);white-space:nowrap;padding-top:.1rem;}
+    .event .agenda strong{display:block;font-size:.95rem;color:var(--ink);}
+    .event .agenda .loc{display:block;font-size:.86rem;line-height:1.45;color:var(--soft);}
 
     /* ---------- volunteer ---------- */
     .vol{background:var(--tide-deep);color:#dce8ec;}
@@ -368,11 +373,15 @@
     <div class="events__grid">
       <!-- TODO: confirm event details/dates and set real registration links -->
       <article class="event">
-        <h3>Tide Mill Dam Restoration: Ground Breaking Ceremony</h3>
-        <div class="date">Wednesday, December 16, 2026, 5:00pm &ndash; 7:30pm, Pequot Yacht Club</div>
+        <h3>Mill River Estuary Foundation Launch</h3>
+        <div class="date">Wednesday, December 16, 2026, 5:00pm &ndash; 7:30pm</div>
         <p>Hear about the state of the historic dam, the restoration plan, and how the community can
           participate in this landmark effort.</p>
-        <div class="foot"><span class="tag">Ceremony</span><a class="rsvp" href="mailto:info@millriverestuary.com?subject=RSVP%3A%20Tide%20Mill%20Dam%20Ground%20Breaking%20Ceremony%20(December%2016%2C%202026)">Attend Free &rarr;</a></div>
+        <ul class="agenda">
+          <li><span class="time">5:00 &ndash; 5:30 PM</span><span class="what"><strong>Project Overview</strong><span class="loc">Tide Mill Building<br>99 Harbor Road<br>Southport, Connecticut</span></span></li>
+          <li><span class="time">5:30 &ndash; 7:30 PM</span><span class="what"><strong>Reception</strong><span class="loc">Pequot Yacht Club<br>669 Harbor Road<br>Southport, Connecticut</span></span></li>
+        </ul>
+        <div class="foot"><span class="tag">Launch</span><a class="rsvp" href="mailto:info@millriverestuary.com?subject=RSVP%3A%20Mill%20River%20Estuary%20Foundation%20Launch%20(December%2016%2C%202026)">Attend Free &rarr;</a></div>
       </article>
       <article class="event">
         <h3>Earth Day 2027 Shoreline Cleanup</h3>
